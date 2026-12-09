@@ -49,3 +49,12 @@ Se comparten el código fuente de la aplicación y los scripts SQL correspondien
 - Se retiró la contraseña incrustada en el código original. Se requiere definir `BD1_DB_PASSWORD` antes de iniciar la aplicación.
 - La vista `vw_ventas_por_agricultor` en `sql/vistas.sql` utiliza `dv.subtotal`, pero esa columna no está definida en `DetalleVenta` dentro del script de tablas. Esa vista debe revisarse antes de ejecutarla.
 - El proyecto se comparte para documentación académica y no ha sido sometido a una prueba integral de ejecución con PostgreSQL en este entorno.
+
+
+## Capturas de ejecución
+
+Aplicación Swing compilada con Maven y ejecutada con una base PostgreSQL temporal. El reporte por monto consultó dos contratos sintéticos. La prueba usó los scripts de tablas y funciones.
+
+![Pantalla principal de la asociación](screenshots/pantalla-principal.jpg)
+
+![Reporte por monto con dos contratos sintéticos](screenshots/reporte-contratos.jpg)

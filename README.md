@@ -58,3 +58,11 @@ Aplicación Swing compilada con Maven y ejecutada con una base PostgreSQL tempor
 ![Pantalla principal de la asociación](screenshots/pantalla-principal.jpg)
 
 ![Reporte por monto con dos contratos sintéticos](screenshots/reporte-contratos.jpg)
+
+
+### Vistas adicionales
+
+- [Importar desde Excel](screenshots/importar-excel.png)
+- [Registrar miembro](screenshots/registrar-miembro.png)
+- [Consultar miembro para simular un pago](screenshots/pagar-membresia.png)
+- [Reporte por beneficio](screenshots/reporte-beneficios.png)
